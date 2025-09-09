@@ -1,0 +1,230 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ATTT\\QuanLyEMP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{744A422D-C8EB-468C-B232-8E67B32C33FA}|QuanLyEMP\\QuanLyEMP.csproj|d:\\attt\\quanlyemp\\quanlyemp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{744A422D-C8EB-468C-B232-8E67B32C33FA}|QuanLyEMP\\QuanLyEMP.csproj|solutionrelative:quanlyemp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{744A422D-C8EB-468C-B232-8E67B32C33FA}|QuanLyEMP\\QuanLyEMP.csproj|d:\\attt\\quanlyemp\\quanlyemp\\employeeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{744A422D-C8EB-468C-B232-8E67B32C33FA}|QuanLyEMP\\QuanLyEMP.csproj|solutionrelative:quanlyemp\\employeeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{744A422D-C8EB-468C-B232-8E67B32C33FA}|QuanLyEMP\\QuanLyEMP.csproj|d:\\attt\\quanlyemp\\quanlyemp\\employeeform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{744A422D-C8EB-468C-B232-8E67B32C33FA}|QuanLyEMP\\QuanLyEMP.csproj|solutionrelative:quanlyemp\\employeeform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{744A422D-C8EB-468C-B232-8E67B32C33FA}|QuanLyEMP\\QuanLyEMP.csproj|D:\\ATTT\\QuanLyEMP\\quanlyemp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{744A422D-C8EB-468C-B232-8E67B32C33FA}|QuanLyEMP\\QuanLyEMP.csproj|solutionrelative:quanlyemp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{744A422D-C8EB-468C-B232-8E67B32C33FA}|QuanLyEMP\\QuanLyEMP.csproj|d:\\attt\\quanlyemp\\quanlyemp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{744A422D-C8EB-468C-B232-8E67B32C33FA}|QuanLyEMP\\QuanLyEMP.csproj|solutionrelative:quanlyemp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{744A422D-C8EB-468C-B232-8E67B32C33FA}|QuanLyEMP\\QuanLyEMP.csproj|D:\\ATTT\\QuanLyEMP\\quanlyemp\\dangki.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{744A422D-C8EB-468C-B232-8E67B32C33FA}|QuanLyEMP\\QuanLyEMP.csproj|solutionrelative:quanlyemp\\dangki.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{744A422D-C8EB-468C-B232-8E67B32C33FA}|QuanLyEMP\\QuanLyEMP.csproj|d:\\attt\\quanlyemp\\quanlyemp\\dangki.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{744A422D-C8EB-468C-B232-8E67B32C33FA}|QuanLyEMP\\QuanLyEMP.csproj|solutionrelative:quanlyemp\\dangki.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\ATTT\\QuanLyEMP\\QuanLyEMP\\QuanLyEMP.csproj.user||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QuanLyEMP\\QuanLyEMP.csproj.user||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{744A422D-C8EB-468C-B232-8E67B32C33FA}|QuanLyEMP\\QuanLyEMP.csproj|d:\\attt\\quanlyemp\\quanlyemp\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{744A422D-C8EB-468C-B232-8E67B32C33FA}|QuanLyEMP\\QuanLyEMP.csproj|solutionrelative:quanlyemp\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{744A422D-C8EB-468C-B232-8E67B32C33FA}|QuanLyEMP\\QuanLyEMP.csproj|d:\\attt\\quanlyemp\\quanlyemp\\quanlyemp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{744A422D-C8EB-468C-B232-8E67B32C33FA}|QuanLyEMP\\QuanLyEMP.csproj|solutionrelative:quanlyemp\\quanlyemp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{744A422D-C8EB-468C-B232-8E67B32C33FA}|QuanLyEMP\\QuanLyEMP.csproj|d:\\attt\\quanlyemp\\quanlyemp\\employeeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{744A422D-C8EB-468C-B232-8E67B32C33FA}|QuanLyEMP\\QuanLyEMP.csproj|solutionrelative:quanlyemp\\employeeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{744A422D-C8EB-468C-B232-8E67B32C33FA}|QuanLyEMP\\QuanLyEMP.csproj|d:\\attt\\quanlyemp\\quanlyemp\\hashhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{744A422D-C8EB-468C-B232-8E67B32C33FA}|QuanLyEMP\\QuanLyEMP.csproj|solutionrelative:quanlyemp\\hashhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{744A422D-C8EB-468C-B232-8E67B32C33FA}|QuanLyEMP\\QuanLyEMP.csproj|d:\\attt\\quanlyemp\\quanlyemp\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{744A422D-C8EB-468C-B232-8E67B32C33FA}|QuanLyEMP\\QuanLyEMP.csproj|solutionrelative:quanlyemp\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 158,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "D:\\ATTT\\QuanLyEMP\\QuanLyEMP\\Form1.resx",
+              "RelativeDocumentMoniker": "QuanLyEMP\\Form1.resx",
+              "ToolTip": "D:\\ATTT\\QuanLyEMP\\QuanLyEMP\\Form1.resx",
+              "RelativeToolTip": "QuanLyEMP\\Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-09-08T03:58:38.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "QuanLyEMP.csproj.user",
+              "DocumentMoniker": "D:\\ATTT\\QuanLyEMP\\QuanLyEMP\\QuanLyEMP.csproj.user",
+              "RelativeDocumentMoniker": "QuanLyEMP\\QuanLyEMP.csproj.user",
+              "ToolTip": "D:\\ATTT\\QuanLyEMP\\QuanLyEMP\\QuanLyEMP.csproj.user",
+              "RelativeToolTip": "QuanLyEMP\\QuanLyEMP.csproj.user",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003464|",
+              "WhenOpened": "2025-09-07T15:40:27.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "QuanLyEMP.csproj",
+              "DocumentMoniker": "D:\\ATTT\\QuanLyEMP\\QuanLyEMP\\QuanLyEMP.csproj",
+              "RelativeDocumentMoniker": "QuanLyEMP\\QuanLyEMP.csproj",
+              "ToolTip": "D:\\ATTT\\QuanLyEMP\\QuanLyEMP\\QuanLyEMP.csproj",
+              "RelativeToolTip": "QuanLyEMP\\QuanLyEMP.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-07T15:40:22.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeForm.Designer.cs",
+              "DocumentMoniker": "D:\\ATTT\\QuanLyEMP\\QuanLyEMP\\EmployeeForm.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLyEMP\\EmployeeForm.Designer.cs",
+              "ToolTip": "D:\\ATTT\\QuanLyEMP\\QuanLyEMP\\EmployeeForm.Designer.cs",
+              "RelativeToolTip": "QuanLyEMP\\EmployeeForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:40:09.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EmployeeForm.cs",
+              "DocumentMoniker": "D:\\ATTT\\QuanLyEMP\\QuanLyEMP\\EmployeeForm.cs",
+              "RelativeDocumentMoniker": "QuanLyEMP\\EmployeeForm.cs",
+              "ToolTip": "D:\\ATTT\\QuanLyEMP\\QuanLyEMP\\EmployeeForm.cs",
+              "RelativeToolTip": "QuanLyEMP\\EmployeeForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T15:10:20.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeForm.cs [Design]",
+              "DocumentMoniker": "D:\\ATTT\\QuanLyEMP\\QuanLyEMP\\EmployeeForm.cs",
+              "RelativeDocumentMoniker": "QuanLyEMP\\EmployeeForm.cs",
+              "ToolTip": "D:\\ATTT\\QuanLyEMP\\QuanLyEMP\\EmployeeForm.cs [Design]",
+              "RelativeToolTip": "QuanLyEMP\\EmployeeForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T15:10:03.789Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ATTT\\QuanLyEMP\\QuanLyEMP\\Program.cs",
+              "RelativeDocumentMoniker": "QuanLyEMP\\Program.cs",
+              "ToolTip": "D:\\ATTT\\QuanLyEMP\\QuanLyEMP\\Program.cs*",
+              "RelativeToolTip": "QuanLyEMP\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T13:16:41.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DANGKI.cs",
+              "DocumentMoniker": "D:\\ATTT\\QuanLyEMP\\QuanLyEMP\\DANGKI.cs",
+              "RelativeDocumentMoniker": "QuanLyEMP\\DANGKI.cs",
+              "ToolTip": "D:\\ATTT\\QuanLyEMP\\QuanLyEMP\\DANGKI.cs",
+              "RelativeToolTip": "QuanLyEMP\\DANGKI.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAywD0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T12:36:19.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DANGKI.cs [Design]",
+              "DocumentMoniker": "D:\\ATTT\\QuanLyEMP\\QuanLyEMP\\DANGKI.cs",
+              "RelativeDocumentMoniker": "QuanLyEMP\\DANGKI.cs",
+              "ToolTip": "D:\\ATTT\\QuanLyEMP\\QuanLyEMP\\DANGKI.cs [Design]",
+              "RelativeToolTip": "QuanLyEMP\\DANGKI.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T09:59:26.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HashHelper.cs",
+              "DocumentMoniker": "D:\\ATTT\\QuanLyEMP\\QuanLyEMP\\HashHelper.cs",
+              "RelativeDocumentMoniker": "QuanLyEMP\\HashHelper.cs",
+              "ToolTip": "D:\\ATTT\\QuanLyEMP\\QuanLyEMP\\HashHelper.cs",
+              "RelativeToolTip": "QuanLyEMP\\HashHelper.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T09:53:37.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\ATTT\\QuanLyEMP\\QuanLyEMP\\Form1.cs",
+              "RelativeDocumentMoniker": "QuanLyEMP\\Form1.cs",
+              "ToolTip": "D:\\ATTT\\QuanLyEMP\\QuanLyEMP\\Form1.cs",
+              "RelativeToolTip": "QuanLyEMP\\Form1.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAIwC0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T09:32:14.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\ATTT\\QuanLyEMP\\QuanLyEMP\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLyEMP\\Form1.Designer.cs",
+              "ToolTip": "D:\\ATTT\\QuanLyEMP\\QuanLyEMP\\Form1.Designer.cs",
+              "RelativeToolTip": "QuanLyEMP\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T09:30:54.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\ATTT\\QuanLyEMP\\QuanLyEMP\\Form1.cs",
+              "RelativeDocumentMoniker": "QuanLyEMP\\Form1.cs",
+              "ToolTip": "D:\\ATTT\\QuanLyEMP\\QuanLyEMP\\Form1.cs [Design]",
+              "RelativeToolTip": "QuanLyEMP\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T09:30:23.548Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
